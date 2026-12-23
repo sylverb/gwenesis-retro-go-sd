@@ -1,17 +1,19 @@
 # Changelog
+Stable version release
 
-## [v0.0.2]
+## [v1.0.0]
 
 ### Added
 
-- initial release
+- Nothing.
 
 ### Changed
 
+- Nothing.
+
 ### Fixed
 
-- Ultimate Mortal Kombat Trilogy now working.
-- The Terminator: fixed PCM sound effects.
+- Nothing.
 
 ### Install
 
